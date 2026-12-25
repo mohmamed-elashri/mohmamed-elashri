@@ -4,7 +4,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,fastapi,django,flask,docker,git,githubactions,sqlite&theme=dark&perline=9">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Cfastapi%2Cdjango%2Cflask%2Cdocker%2Cgit%2Cgithubactions%2Csqlite&theme=dark&perline=9">
     <img alt="Python, PyTorch, FastAPI, Django, Flask, Docker, Git, GitHub Actions, SQLite" src="https://skillicons.dev/icons?i=py,pytorch,fastapi,django,flask,docker,git,githubactions,sqlite&theme=light&perline=9">
   </picture>
 </p>
