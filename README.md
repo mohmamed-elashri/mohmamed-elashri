@@ -17,13 +17,19 @@ I am a third-year Artificial Intelligence student focused on shipping machine le
 
 | Area | What I use |
 |------|------------|
-| AI & ML | PyTorch, Hugging Face Transformers, Fine-tuning (MARBERT, CAMeLBERT-Mix), scikit-learn, NLP, Demand Forecasting |
+| AI & ML | PyTorch, Hugging Face Transformers, Fine-tuning (MARBERT, CAMeLBERT-Mix), Computer Vision (MediaPipe 3D Landmarks), scikit-learn, NLP, Demand Forecasting |
 | LLM & RAG | Retrieval-Augmented Generation (RAG), Hybrid BM25 + Dense Retrieval, ChromaDB, LLM API Integration, Citation Grounding |
 | Backend & Serving | Python, FastAPI, Django, Django REST Framework, Flask, REST API design, input validation, Redis rate limiting |
 | Data & Storage | Pandas, NumPy, SQL, Django ORM, SQLite |
 | Testing & Delivery | pytest, unittest, GitHub Actions CI, Docker, Docker Compose, Bandit |
 
 ## Featured projects
+
+### [EsharaAI — Arabic & Egyptian Sign Language Recognition](https://github.com/mohmamed-elashri/EsharaAI-Sign-Language)
+Real-time 32-class Arabic & Egyptian Sign Language recognition powered by MediaPipe 3D hand landmarks and a lightweight PyTorch Residual MLP (`SignResMLP`, 1.25 MB).
+- Engineered an 88-dim translation-, scale-, and handedness-invariant geometric feature pipeline trained on `202,957` real landmark samples across 4 datasets (`ASLAD`, `ArASL`, `ArSL21L`, `AASL`)
+- Achieved **`98.78%` Top-1 Accuracy** (**`98.79%` Macro-F1**, **`99.74%` Top-3**) on `25,347` unseen official test samples with sub-millisecond CPU inference via FastAPI
+- Bilingual (Arabic RTL / English LTR) live webcam studio with 32-sign interactive test deck, Arabic word builder, `ar-EG` speech synthesis, Docker, and GitHub Actions CI
 
 ### [InsightAI Platform](https://github.com/mohmamed-elashri/InsightAI-Platform)
 Bilingual (Arabic RTL / English LTR) Aspect-Based Sentiment Analysis platform for real-world Arabic and Egyptian dialect customer reviews.
