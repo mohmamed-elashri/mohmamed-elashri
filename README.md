@@ -1,6 +1,7 @@
 <h1 align="center">Mohamed Elashri</h1>
 <p align="center"><b>AI &amp; ML Engineer | Backend Developer | Python, PyTorch, RAG &amp; FastAPI</b></p>
 <p align="center">Delta University for Science and Technology, Egypt<br>Open to AI/ML engineering and Python backend internships</p>
+<p align="center"><a href="Mohamed_Elashri_CV.pdf"><b>Download my CV (PDF)</b></a></p>
 
 <p align="center">
   <picture>
